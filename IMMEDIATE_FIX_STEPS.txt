@@ -1,0 +1,47 @@
+🔧 IMMEDIATE FIX FOR RLS POLICY ERROR - 5 MINUTES ONLY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❌ ERROR YOU'RE SEEING:
+"new row violates row-level security policy for table \"store_config\""
+or
+"Error creating default store config"
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ FIX (5 STEPS):
+
+1️⃣  COPY the entire content of: QUICK_RLS_FIX.sql
+
+2️⃣  Go to: https://supabase.com/dashboard
+    → Click your project "cake6" or similar
+    → Left menu > SQL Editor
+    
+3️⃣  PASTE the SQL code into the editor (big text box)
+
+4️⃣  Click the blue "RUN" button
+
+5️⃣  REFRESH your app (Refresh Preview or F5)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 EXPECTED RESULT:
+
+After the SQL runs successfully:
+✅ Store config loads without errors
+✅ No more RLS policy violations
+✅ Your app works normally
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ NEED MORE DETAILS?
+
+Read these files in order:
+1. RLS_POLICY_FIX_GUIDE.md  ← Full explanation
+2. QUICK_RLS_FIX.sql        ← The SQL to run
+3. IMMEDIATE_FIX_STEPS.txt  ← This file
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 THAT'S IT! The error should be fixed.
+
+Questions? Check the other markdown files for detailed explanations.
